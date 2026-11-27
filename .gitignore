@@ -1,0 +1,35 @@
+
+# Виртуальная среда Python
+.venv/
+venv/
+
+# Служебные файлы Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Настройки среды разработки
+.idea/
+.vscode/
+
+# Исходные и обработанные датасеты
+data/raw/
+data/processed/
+
+# Результаты классификации
+classification_results.csv
+full_classification_results.csv
+
+# Локальные настройки и секреты
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Временные файлы
+*.log
+.DS_Store
+Thumbs.db
+# Вспомогательные исследовательские файлы
+archive/
+test_model_api.py
+sample_traffic.csv
