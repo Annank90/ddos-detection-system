@@ -90,6 +90,7 @@ python -m streamlit run app.py
 **Датасет CICIoT2023:** University of New Brunswick, Canadian Institute for Cybersecurity.
 
 https://www.unb.ca/cic/datasets/iotdataset-2023.html
+Официальный набор данных CICIoT2023 (University of New Brunswick) изучался на предварительном этапе, но непосредственно в реализации и тестировании итогового программного прототипа не использовался. Материалы сохранены для дальнейшего исследования в рамках магистерской ВКР.
 
 **Дополнительная CSV-выгрузка CICIoT2023:** Kaggle.
 
